@@ -1,0 +1,188 @@
+  gihub codigo 
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRP TAVERAS TRAVELS AGENCY</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        section {
+            padding: 2rem;
+            margin: 1rem;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: #333;
+        }
+        .vuelos, .hoteles, .excursiones {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .vuelos div, .hoteles div, .excursiones div {
+            flex: 1 1 calc(33.333% - 1rem);
+            background-color: #e9e9e9;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .vuelos img, .hoteles img, .excursiones img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .boton-reserva, .boton-whatsapp {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.5rem 1rem;
+            background-color: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        .boton-reserva:hover, .boton-whatsapp:hover {
+            background-color: #25d366; /* verde WhatsApp */
+        }
+        .contacto form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .contacto input, .contacto textarea {
+            padding: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            width: 100%;
+        }
+        .contacto button {
+            padding: 0.8rem;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+        .contacto button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>FRP TAVERAS TRAVELS AGENCY</h1>
+    <p>¡Tu agencia de viajes confiable en la República Dominicana!</p>
+</header>
+
+<section>
+    <h2>Vuelos Disponibles</h2>
+    <div class="vuelos">
+        <div>
+            <h3>JetBlue Airways</h3>
+            <img src="ruta/a/imagen/jetblue.jpg" alt="JetBlue Airways">
+            <p>Conexiones directas desde Nueva York, Miami y Boston.</p>
+            <a href="https://www.jetblue.com" class="boton-reserva" target="_blank">Reservar Vuelo</a>
+            <a href="https://wa.me/18097011169?text=Hola,%20quiero%20reservar%20un%20vuelo%20con%20JetBlue" class="boton-whatsapp" target="_blank">Reservar por WhatsApp</a>
+        </div>
+        <div>
+            <h3>American Airlines</h3>
+            <img src="ruta/a/imagen/americanairlines.jpg" alt="American Airlines">
+            <p>Vuelos frecuentes desde Dallas, Miami y Charlotte.</p>
+            <a href="https://www.aa.com" class="boton-reserva" target="_blank">Reservar Vuelo</a>
+            <a href="https://wa.me/18097011169?text=Hola,%20quiero%20reservar%20un%20vuelo%20con%20American%20Airlines" class="boton-whatsapp" target="_blank">Reservar por WhatsApp</a>
+        </div>
+        <div>
+            <h3>Arajet</h3>
+            <img src="ruta/a/imagen/arajet.jpg" alt="Arajet">
+            <p>Aerolínea nacional con rutas a varios destinos del Caribe y América Latina.</p>
+            <a href="https://arajet.com" class="boton-reserva" target="_blank">Reservar Vuelo</a>
+            <a href="https://wa.me/18097011169?text=Hola,%20quiero%20reservar%20un%20vuelo%20con%20Arajet" class="boton-whatsapp" target="_blank">Reservar por WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Hoteles Recomendados</h2>
+    <div class="hoteles">
+        <div>
+            <h3>Bahia Principe Luxury Ambar</h3>
+            <img src="ruta/a/imagen/bahia_principe.jpg" alt="Bahia Principe Luxury Ambar">
+            <p>Ubicado en Punta Cana, ofrece todo incluido solo para adultos.</p>
+            <a href="https://www.bahia-principe.com/es/hoteles/republica-dominicana/punta-cana/bahia-principe-luxury-ambar/" class="boton-reserva" target="_blank">Reservar Hotel</a>
+            <a href="https://wa.me/18097011169?text=Hola,%20quiero%20reservar%20el%20hotel%20Bahia%20Principe%20Luxury%20Ambar" class="boton-whatsapp" target="_blank">Reservar por WhatsApp</a>
+        </div>
+        <div>
+            <h3>Hyatt Ziva Cap Cana</h3>
+            <img src="ruta/a/imagen/hyatt_ziva.jpg" alt="Hyatt Ziva Cap Cana">
+            <p>Resort familiar frente al mar con múltiples opciones gastronómicas.</p>
+            <a href="https://www.hyatt.com/es-ES/hotel/dominican-republic/hyatt-ziva-cap-cana/capza" class="boton-reserva" target="_blank">Reservar Hotel</a>
+            <a href="https://wa.me/18097011169?text=Hola,%20quiero%20reservar%20el%20hotel%20Hyatt%20Ziva%20Cap%20Cana" class="boton-whatsapp" target="_blank">Reservar por WhatsApp</a>
+        </div>
+        <div>
+            <h3>Riu Republica</h3>
+            <img src="ruta/a/imagen/riu_republica.jpg" alt="Riu Republica">
+            <p>Hotel solo para adultos en Arena Gorda, Punta Cana.</p>
+            <a href="https://www.riu.com/es/hotel/republica-dominicana/punta-cana/hotel-riu-republica/" class="boton-reserva" target="_blank">Reservar Hotel</a>
+            <a href="https://wa.me/18097011169?text=Hola,%20quiero%20reservar%20el%20hotel%20Riu%20Republica" class="boton-whatsapp" target="_blank">Reservar por WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Excursiones Populares</h2>
+    <div class="excursiones">
+        <div>
+            <h3>Parapente en Jarabacoa</h3>
+            <img src="ruta/a/imagen/parapente_jarabacoa.jpg" alt="Parapente en Jarabacoa">
+            <p>Vuela sobre las montañas de la Cordillera Central.</p>
+            <a href="#" class="boton-reserva">Reservar Excursión</a>
+            <a href="https://wa.me/18097011169?text=Hola,%20quiero%20reservar%20la%20excursión%20Parapente%20en%20Jarabacoa" class="boton-whatsapp" target="_blank">Reservar por WhatsApp</a>
+        </div>
+        <div>
+            <h3>Isla Saona</h3>
+            <img src="ruta/a/imagen/isla_saona.jpg" alt="Isla Saona">
+            <p>Excursión en barco a una de las playas más hermosas del Caribe.</p>
+            <a href="#" class="boton-reserva">Reservar Excursión</a>
+            <a href="https://wa.me/18097011169?text=Hola,%20quiero%20reservar%20la%20excursión%20Isla%20Saona" class="boton-whatsapp" target="_blank">Reservar por WhatsApp</a>
+        </div>
+        <div>
+            <h3>Cayo Levantado</h3>
+            <img src="ruta/a/imagen/cayo_levantado.jpg" alt="Cayo Levantado">
+            <p>Isla paradisíaca en la bahía de Samaná.</p>
+            <a href="#" class="boton-reserva">Reservar Excursión</a>
+            <a href="https://wa.me/18097011169?text=Hola,%20quiero%20reservar%20la%20excursión%20Cayo%20Levantado" class="boton-whatsapp" target="_blank">Reservar por WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+<section class="contacto">
+    <h2>Contacto</h2>
+    <!-- Formulario con Formspree -->
+    <form action="https://formspree.io/f/xpwjjdrv" method="POST">
+        <label>
+            Tu correo electrónico:
+            <input type="email" name="email" required>
+        </label>
+        <label>
+            Tu mensaje:
+            <textarea name="message" required></textarea>
+        </label>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+</body>
+</html>
